@@ -1,3 +1,7 @@
+# jpcity (development version)
+
+* Updated the maintainer email address to dev@uchidamizuki.com.
+
 # jpcity 0.3.0
 
 * Change internal representation of `jpcity_city` object to not use `NA`. This allows `tidyr::drop_na()` (`vctrs::vec_detect_complete()`) to work correctly.

@@ -2,7 +2,7 @@ Package: jpcity
 Type: Package
 Title: Read and Convert Japanese Municipality Codes
 Version: 0.3.0
-Authors@R: person("Mizuki", "Uchida", email = "uchidamizuki@vivaldi.net", role = c("aut", "cre"))
+Authors@R: person("Mizuki", "Uchida", email = "dev@uchidamizuki.com", role = c("aut", "cre"))
 Description: Read Japanese city codes (<https://www.e-stat.go.jp/municipalities/cities>) 
     to get city and prefecture names, or convert to city codes at different 
     points in time. In addition, it merges or splits wards of designated cities
